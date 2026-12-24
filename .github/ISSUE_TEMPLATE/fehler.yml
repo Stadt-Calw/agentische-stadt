@@ -1,0 +1,19 @@
+name: Fehler oder veraltete Angabe
+description: Etwas stimmt nicht oder nicht mehr.
+body:
+  - type: input
+    id: stelle
+    attributes:
+      label: Dokument und Abschnitt
+    validations:
+      required: true
+  - type: textarea
+    id: berichtigung
+    attributes:
+      label: Was stimmt nicht, und was wäre richtig?
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Quelle

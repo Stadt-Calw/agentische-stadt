@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bitte so zitieren:"
+title: "Die agentische Stadt. Strategisches Konzept der Stadt Calw"
+type: report
+authors:
+  - family-names: Kling
+    given-names: Florian
+    affiliation: Stadt Calw
+version: "2026.12"
+license: CC-BY-4.0

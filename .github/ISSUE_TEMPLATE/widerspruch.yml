@@ -1,0 +1,16 @@
+name: Widerspruch oder Ergänzung
+description: Eine andere Sicht, eine eigene Erfahrung oder ein Vorschlag.
+body:
+  - type: input
+    id: stelle
+    attributes:
+      label: These, Regel oder Forderung
+    validations:
+      required: true
+  - type: textarea
+    id: beitrag
+    attributes:
+      label: Ihre Sicht oder Erfahrung
+      description: Bitte keine personenbezogenen Daten und keine vertraulichen Vorgänge eintragen.
+    validations:
+      required: true

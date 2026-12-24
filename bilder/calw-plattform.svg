@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 792" role="img" aria-labelledby="t d" font-family="'Segoe UI',Aptos,Arial,sans-serif"><title id="t">Zielbild: die Calw-Plattform</title><desc id="d">Fünf Ebenen: Zugänge, KI-Ebene, Calw-Plattform mit Anwendungsplattform und Datendrehscheibe, angeschlossene Systeme, Fundament. Jedes System ist über einen gemeinsamen Andockpunkt verbunden.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00797a"/></marker></defs><rect width="1000" height="792" fill="#fff"/><rect x="2" y="2" width="136" height="92" rx="8" fill="#f7a600"/>
+<text x="70.0" y="53.8" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Zugänge</text>
+<rect x="152.0" y="2" width="416.0" height="92" rx="8" fill="#fff" stroke="#f7a600" stroke-width="2"/>
+<text x="360.0" y="41.9" font-size="18" fill="#222222" text-anchor="middle" font-weight="700">Bürger und Unternehmen</text>
+<text x="360.0" y="67.0" font-size="16" fill="#444444" text-anchor="middle">Website · Online-Anträge · digitale Identität · Telefon-KI</text>
+<line x1="360.0" y1="96" x2="360.0" y2="119" stroke="#00797a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="582.0" y="2" width="416.0" height="92" rx="8" fill="#fff" stroke="#00797a" stroke-width="2"/>
+<text x="790.0" y="31.6" font-size="18" fill="#222222" text-anchor="middle" font-weight="700">Mitarbeitende und Fachbereiche</text>
+<text x="790.0" y="56.7" font-size="16" fill="#444444" text-anchor="middle">Büroanwendungen · Fach-Apps · KI-Assistenten · eigene</text>
+<text x="790.0" y="77.2" font-size="16" fill="#444444" text-anchor="middle">Agenten</text>
+<line x1="790.0" y1="96" x2="790.0" y2="119" stroke="#00797a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="2" y="122" width="136" height="76" rx="8" fill="#fdc700"/>
+<text x="70.0" y="165.8" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">KI-Ebene</text>
+<rect x="152" y="122" width="846" height="76" rx="8" fill="#fff2c0"/>
+<text x="575.0" y="153.9" font-size="18" fill="#222222" text-anchor="middle" font-weight="700">Modelle je Aufgabe: mehrere KI-Modelle, Verarbeitung in der EU</text>
+<text x="575.0" y="179.0" font-size="16" fill="#444444" text-anchor="middle">Agenten mit Register, Freigabe und Protokoll</text>
+<line x1="360.0" y1="200" x2="360.0" y2="223" stroke="#00797a" stroke-width="3" marker-end="url(#a)"/>
+<line x1="790.0" y1="200" x2="790.0" y2="223" stroke="#00797a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="2" y="226" width="136" height="310" rx="8" fill="#00797a"/>
+<text x="70.0" y="386.8" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">Calw-Plattform</text>
+<rect x="152" y="226" width="846" height="310" rx="8" fill="#00797a"/>
+<text x="166" y="254.0" font-size="18" fill="#fff" text-anchor="start" font-weight="700">Anwendungsplattform</text>
+<rect x="166" y="266" width="818" height="86" rx="8" fill="#fff"/>
+<text x="180" y="291.0" font-size="16" fill="#00797a" text-anchor="start" font-weight="700">Laufzeit</text>
+<text x="297" y="291.0" font-size="16" fill="#444444" text-anchor="start">für Apps, Agenten und Dauerdienste</text>
+<text x="180" y="315.0" font-size="16" fill="#00797a" text-anchor="start" font-weight="700">Auslieferung</text>
+<text x="297" y="315.0" font-size="16" fill="#444444" text-anchor="start">geprüft: Test → Freigabe → Produktion</text>
+<text x="180" y="339.0" font-size="16" fill="#00797a" text-anchor="start" font-weight="700">Betrieb</text>
+<text x="297" y="339.0" font-size="16" fill="#444444" text-anchor="start">Zugangsschutz, Überwachung, Kostenbudgets</text>
+<text x="166" y="384.0" font-size="18" fill="#fff" text-anchor="start" font-weight="700">API-Schnittstelle und Datendrehscheibe: ein Andockpunkt für alle</text>
+<rect x="166.0" y="398" width="155.6" height="124" rx="8" fill="#fff"/>
+<text x="243.8" y="443.3" font-size="17" fill="#00797a" text-anchor="middle" font-weight="700">Schnittstellen</text>
+<text x="243.8" y="468.1" font-size="16" fill="#444444" text-anchor="middle">ein Zugang,</text>
+<text x="243.8" y="488.6" font-size="16" fill="#444444" text-anchor="middle">Berechtigungen</text>
+<rect x="331.6" y="398" width="155.6" height="124" rx="8" fill="#fff"/>
+<text x="409.40000000000003" y="453.5" font-size="17" fill="#00797a" text-anchor="middle" font-weight="700">Abläufe</text>
+<text x="409.40000000000003" y="478.3" font-size="16" fill="#444444" text-anchor="middle">Ereignisse, Fristen</text>
+<rect x="497.2" y="398" width="155.6" height="124" rx="8" fill="#fff"/>
+<text x="575.0" y="443.3" font-size="17" fill="#00797a" text-anchor="middle" font-weight="700">Fachdaten</text>
+<text x="575.0" y="468.1" font-size="16" fill="#444444" text-anchor="middle">Datenbank,</text>
+<text x="575.0" y="488.6" font-size="16" fill="#444444" text-anchor="middle">Wissensbasis</text>
+<rect x="662.8" y="398" width="155.6" height="124" rx="8" fill="#fff"/>
+<text x="740.5999999999999" y="443.3" font-size="17" fill="#00797a" text-anchor="middle" font-weight="700">KI-Zugang</text>
+<text x="740.5999999999999" y="468.1" font-size="16" fill="#444444" text-anchor="middle">gemeinsame</text>
+<text x="740.5999999999999" y="488.6" font-size="16" fill="#444444" text-anchor="middle">Anbindungen</text>
+<rect x="828.4" y="398" width="155.6" height="124" rx="8" fill="#fff"/>
+<text x="906.1999999999999" y="433.1" font-size="17" fill="#00797a" text-anchor="middle" font-weight="700">Identität</text>
+<text x="906.1999999999999" y="457.8" font-size="16" fill="#444444" text-anchor="middle">Rechte der</text>
+<text x="906.1999999999999" y="478.3" font-size="16" fill="#444444" text-anchor="middle">fragenden Person,</text>
+<text x="906.1999999999999" y="498.8" font-size="16" fill="#444444" text-anchor="middle">Protokoll</text>
+<rect x="2" y="596" width="136" height="104" rx="8" fill="#606060"/>
+<text x="70.0" y="653.8" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">Systeme</text>
+<rect x="2" y="718" width="136" height="72" rx="8" fill="#d14b1a"/>
+<text x="70.0" y="759.8" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">Fundament</text>
+<line x1="182.0" y1="540" x2="182.0" y2="592" stroke="#00797a" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="196.0" y="573.0" font-size="16" fill="#00797a" text-anchor="start" font-weight="700">Datenaustausch</text>
+<rect x="152.0" y="596" width="201.0" height="104" rx="8" fill="#f1f1f1" stroke="#bbbbbb" stroke-width="2"/>
+<text x="252.5" y="620.4" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Kommunale</text>
+<text x="252.5" y="642.2" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Fachverfahren</text>
+<text x="252.5" y="667.0" font-size="16" fill="#444444" text-anchor="middle">Finanzen, Einwohner,</text>
+<text x="252.5" y="687.4" font-size="16" fill="#444444" text-anchor="middle">Personal</text>
+<rect x="152.0" y="718" width="201.0" height="72" rx="8" fill="#f8e0d9"/>
+<text x="252.5" y="749.2" font-size="16" fill="#222222" text-anchor="middle" font-weight="700">Getrenntes, geschütztes</text>
+<text x="252.5" y="769.7" font-size="16" fill="#222222" text-anchor="middle" font-weight="700">Netz</text>
+<line x1="397.0" y1="540" x2="397.0" y2="592" stroke="#00797a" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="411.0" y="573.0" font-size="16" fill="#00797a" text-anchor="start" font-weight="700">Schnittstelle</text>
+<rect x="367.0" y="596" width="201.0" height="104" rx="8" fill="#f1f1f1" stroke="#bbbbbb" stroke-width="2"/>
+<text x="467.5" y="620.4" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Büro und</text>
+<text x="467.5" y="642.2" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Zusammenarbeit</text>
+<text x="467.5" y="667.0" font-size="16" fill="#444444" text-anchor="middle">E-Akte, Besprechungen,</text>
+<text x="467.5" y="687.4" font-size="16" fill="#444444" text-anchor="middle">E-Mail</text>
+<rect x="367.0" y="718" width="201.0" height="72" rx="8" fill="#f8e0d9"/>
+<text x="467.5" y="749.2" font-size="16" fill="#222222" text-anchor="middle" font-weight="700">Betrieb im deutschen</text>
+<text x="467.5" y="769.7" font-size="16" fill="#222222" text-anchor="middle" font-weight="700">Rechenzentrum</text>
+<line x1="612.0" y1="540" x2="612.0" y2="592" stroke="#00797a" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="626.0" y="573.0" font-size="16" fill="#00797a" text-anchor="start" font-weight="700">Schnittstellen</text>
+<rect x="582.0" y="596" width="201.0" height="104" rx="8" fill="#f1f1f1" stroke="#bbbbbb" stroke-width="2"/>
+<text x="682.5" y="620.4" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Dienste aus dem</text>
+<text x="682.5" y="642.2" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Internet</text>
+<text x="682.5" y="667.0" font-size="16" fill="#444444" text-anchor="middle">Personal, Bauamt,</text>
+<text x="682.5" y="687.4" font-size="16" fill="#444444" text-anchor="middle">Ratsinformation</text>
+<rect x="582.0" y="718" width="201.0" height="72" rx="8" fill="#f8e0d9"/>
+<text x="682.5" y="749.2" font-size="16" fill="#222222" text-anchor="middle" font-weight="700">Datensicherung,</text>
+<text x="682.5" y="769.7" font-size="16" fill="#222222" text-anchor="middle" font-weight="700">Wiederanlauf</text>
+<line x1="827.0" y1="540" x2="827.0" y2="592" stroke="#00797a" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="841.0" y="573.0" font-size="16" fill="#00797a" text-anchor="start" font-weight="700">direkt</text>
+<rect x="797.0" y="596" width="201.0" height="104" rx="8" fill="#f1f1f1" stroke="#bbbbbb" stroke-width="2"/>
+<text x="897.5" y="631.3" font-size="17" fill="#222222" text-anchor="middle" font-weight="700">Eigene Anwendungen</text>
+<text x="897.5" y="656.1" font-size="16" fill="#444444" text-anchor="middle">Steuerungscockpit,</text>
+<text x="897.5" y="676.6" font-size="16" fill="#444444" text-anchor="middle">Stellenportal</text>
+<rect x="797.0" y="718" width="201.0" height="72" rx="8" fill="#f8e0d9"/>
+<text x="897.5" y="759.4" font-size="16" fill="#222222" text-anchor="middle" font-weight="700">Informationssicherheit</text></svg>
