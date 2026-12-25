@@ -4,7 +4,7 @@
 
 Strategisches Konzept der Stadt Calw · Ausgabe 2026.12
 
-**Herunterladen:** [Konzept als PDF und Muster-Dienstanweisung als Word-Datei](../../releases/latest)
+**Herunterladen:** [Konzept als PDF, Muster-Dienstanweisung als Word-Datei und Präsentation für den Gemeinderat](../../releases/latest)
 
 **KI ersetzt keine Verwaltung. Sie macht sie wieder funktionsfähig.** Dafür muss die Verwaltung zuerst ihre Hausaufgaben machen: Papier ablösen, Veränderung fördern und Schnittstellen schaffen. Sonst steht auch der beste Agent nur vor dem Aktenschrank.
 
